@@ -4,6 +4,9 @@ An end-to-end data science project focused on analysing air pollution patterns, 
 
 The project uses historical hourly air quality data from the Aotizhongxin monitoring station in Beijing, China. It combines exploratory data analysis, time-series forecasting, machine learning, and an interactive Streamlit dashboard.
 
+GitHub repository: https://github.com/vaibhav-pandey-hub/air-quality-intelligence
+View the live dashboard on: https://vaibhav-air-quality.streamlit.app/
+
 ## Project Overview
 
 Air pollution is a major environmental concern, and understanding how pollutant concentrations evolve over time can support better environmental analysis and risk assessment.
