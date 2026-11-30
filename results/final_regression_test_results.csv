@@ -1,0 +1,4 @@
+Forecast Horizon,Test Observations,GB MAE (µg/m³),GB RMSE (µg/m³),GB R²,Persistence MAE (µg/m³),Persistence RMSE (µg/m³),Persistence R²,MAE Improvement (%),RMSE Improvement (%)
+6h,5117.0,33.769,56.994,0.63,36.179,62.306,0.558,6.66,8.525
+12h,5098.0,45.851,71.723,0.416,50.492,82.629,0.225,9.191,13.199
+24h,5069.0,57.474,82.024,0.239,67.536,101.263,-0.16,14.898,18.999
